@@ -3,3 +3,6 @@ Josephine Cattell
 this program will be an if-elif-else chain to determing the stages of life
 2/13/2026"""
 
+age = int(input("Please enter age."))
+if age<2:
+    print("This person is a baby.")
