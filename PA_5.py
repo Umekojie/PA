@@ -10,3 +10,6 @@ elif age<4:
     print("This person is a toddler.")
 elif age>=4 and age<13:
     print("This person is a kid")
+elif age>=13 and age<20:
+    print("This person is a teenager.")
+    
