@@ -14,5 +14,5 @@ elif age>=13 and age<20:
     print("This person is a teenager.")
 elif age>=20 and age<65:
     print("This person is an adult.")
-else age>=65:
+else :
     print("This person is an elder.")
